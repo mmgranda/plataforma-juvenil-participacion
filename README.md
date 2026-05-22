@@ -3,7 +3,7 @@
 Este repositorio será utilizado para construir progresivamente un proyecto pedagógico sobre participación juvenil, transparencia, control ciudadano y tecnología.
 
 ## Advertencia
-NOMBRE DEL ESTUDIANTE: ALEXANDER LINARES
+NOMBRE DEL ESTUDIANTE:
 
 NOMBRE DE LA PLATAFORMA:
 Plataforma juvenil de participacion
